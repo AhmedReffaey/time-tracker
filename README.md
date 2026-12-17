@@ -10,8 +10,8 @@ Mobile time clock · REST API · admin dashboard, built as one connected system 
 
 ## Videos
 
-- Walkthrough (4–5 min): _link_
-- Strength Showcase (2–3 min): _link_
+- Walkthrough (4–5 min): https://www.awesomescreenshot.com/video/59268888?key=4587e05e4d6e5618eaed382380a633a3
+- Strength Showcase (2–3 min): https://www.awesomescreenshot.com/video/59269644?key=cc40deca4c72b8cd23369d1333f7e7a1
 
 ## Quick start
 
